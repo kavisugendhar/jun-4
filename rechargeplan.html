@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        class recharge {
+
+                
+
+            amountplan()
+            {
+                 let a =300
+                 let b= 400
+                 
+
+                if(a >=299 && b<=499){
+                    return "299---Unlimited 5g +2.5GB/day 1 month"
+                  
+                }
+                else{
+                    return " no plans"
+                }
+            }
+                datapack()
+                 {
+
+                    let a = 499
+                if(a ==299 ) {
+
+                    return "Unlimited 5g +2.5GB/day 1 month"
+                }
+
+                else if( a == 399) {
+
+                    return "Unlimited calls Unlimited 5g + 3gb/day 2 month"
+
+                }
+
+                 else if( a == 499) {
+
+                    return "Unlimited calls Unlimited 5g + 4gb/day 2 month"
+
+                }
+
+                 else if( a == 599) {
+
+                    return "Unlimited calls Unlimited 5g + 5gb/day 3 month"
+
+                }
+
+                 else if( a == 699) {
+
+                    return "Unlimited calls Unlimited 5g + 6gb/day 3 month "
+
+                }
+
+                 else if( a == 799) {
+
+                    return "Unlimited calls Unlimited 5g + 7gb/day 4 month"
+
+                }
+                else{
+                    return " Package Not Available"
+                }
+            }
+        }
+
+        const Net = new recharge()
+
+        console.log( Net.datapack())
+        console.log( Net.amountplan())
+    </script>
+</body>
+</html>
